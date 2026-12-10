@@ -1,2 +1,2 @@
 # Taxwell-Test
-Test pages for Main Account (Chat)
+Test pages for DSZoom Account (Chat)
